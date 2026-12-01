@@ -1,7 +1,56 @@
 {
-  "date": "2026-11-27",
-  "regime": "BEAR",
+  "date": "2026-11-30",
+  "regime": "SIDEWAYS",
   "sideways_mode": "HYBRID",
-  "leaders": [],
-  "candidates": []
+  "leaders": [
+    "XLP",
+    "XLC"
+  ],
+  "candidates": [
+    {
+      "ticker": "TGT",
+      "sector": "XLP",
+      "composite_score": 2.5,
+      "entry_price": 170.99,
+      "stop": 157.48,
+      "weight_pct": 27.4,
+      "shares": 64
+    },
+    {
+      "ticker": "DIS",
+      "sector": "XLC",
+      "composite_score": 2.5,
+      "entry_price": 128.59,
+      "stop": 120.44,
+      "weight_pct": 27.4,
+      "shares": 85
+    },
+    {
+      "ticker": "PG",
+      "sector": "XLP",
+      "composite_score": 3.8,
+      "entry_price": 172.96,
+      "stop": 165.92,
+      "weight_pct": 18.1,
+      "shares": 41
+    },
+    {
+      "ticker": "MO",
+      "sector": "XLP",
+      "composite_score": 4.7,
+      "entry_price": 76.43,
+      "stop": 72.27,
+      "weight_pct": 14.6,
+      "shares": 76
+    },
+    {
+      "ticker": "COST",
+      "sector": "XLP",
+      "composite_score": 5.5,
+      "entry_price": 1079.73,
+      "stop": 1036.55,
+      "weight_pct": 12.5,
+      "shares": 4
+    }
+  ]
 }
