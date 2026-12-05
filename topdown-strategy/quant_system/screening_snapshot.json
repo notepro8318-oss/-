@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "regime": "SIDEWAYS",
   "sideways_mode": "HYBRID",
   "leaders": [
     "XLU",
-    "XLC"
+    "XLI"
   ],
   "candidates": [
     {
-      "ticker": "DIS",
-      "sector": "XLC",
-      "composite_score": 1.3,
-      "entry_price": 129.95,
-      "stop": 121.49,
-      "weight_pct": 38.5,
-      "shares": 118
+      "ticker": "ADP",
+      "sector": "XLI",
+      "composite_score": 1.6,
+      "entry_price": 320.06,
+      "stop": 304.22,
+      "weight_pct": 36.5,
+      "shares": 45
     },
     {
       "ticker": "ED",
       "sector": "XLU",
       "composite_score": 2.3,
-      "entry_price": 120.39,
-      "stop": 114.95,
-      "weight_pct": 21.7,
-      "shares": 72
+      "entry_price": 121.69,
+      "stop": 116.24,
+      "weight_pct": 25.4,
+      "shares": 83
     },
     {
       "ticker": "DUK",
       "sector": "XLU",
-      "composite_score": 3.1,
-      "entry_price": 131.35,
-      "stop": 126.29,
-      "weight_pct": 16.1,
-      "shares": 49
+      "composite_score": 4.1,
+      "entry_price": 132.17,
+      "stop": 127.25,
+      "weight_pct": 14.2,
+      "shares": 43
     },
     {
       "ticker": "D",
       "sector": "XLU",
-      "composite_score": 3.6,
-      "entry_price": 69.83,
-      "stop": 67.21,
-      "weight_pct": 13.9,
-      "shares": 79
+      "composite_score": 4.6,
+      "entry_price": 69.17,
+      "stop": 66.52,
+      "weight_pct": 12.7,
+      "shares": 73
     },
     {
-      "ticker": "SO",
-      "sector": "XLU",
-      "composite_score": 5.1,
-      "entry_price": 96.15,
-      "stop": 92.24,
-      "weight_pct": 9.8,
-      "shares": 40
+      "ticker": "UNP",
+      "sector": "XLI",
+      "composite_score": 5.2,
+      "entry_price": 302.24,
+      "stop": 285.96,
+      "weight_pct": 11.2,
+      "shares": 14
     }
   ]
 }
