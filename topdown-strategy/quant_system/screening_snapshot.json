@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-21",
   "regime": "SIDEWAYS",
   "sideways_mode": "HYBRID",
   "leaders": [
-    "XLU",
+    "XLV",
     "XLC"
   ],
   "candidates": [
     {
+      "ticker": "AMGN",
+      "sector": "XLV",
+      "composite_score": 2.5,
+      "entry_price": 470.13,
+      "stop": 442.78,
+      "weight_pct": 25.1,
+      "shares": 21
+    },
+    {
+      "ticker": "TMO",
+      "sector": "XLV",
+      "composite_score": 2.6,
+      "entry_price": 721.57,
+      "stop": 670.44,
+      "weight_pct": 24.2,
+      "shares": 13
+    },
+    {
       "ticker": "DIS",
       "sector": "XLC",
-      "composite_score": 1.8,
-      "entry_price": 132.15,
-      "stop": 125.82,
-      "weight_pct": 31.5,
-      "shares": 95
+      "composite_score": 2.9,
+      "entry_price": 130.73,
+      "stop": 124.31,
+      "weight_pct": 21.7,
+      "shares": 66
     },
     {
       "ticker": "VZ",
       "sector": "XLC",
-      "composite_score": 1.9,
-      "entry_price": 50.41,
-      "stop": 47.81,
-      "weight_pct": 29.8,
-      "shares": 236
+      "composite_score": 4.1,
+      "entry_price": 50.18,
+      "stop": 47.46,
+      "weight_pct": 15.3,
+      "shares": 122
     },
     {
-      "ticker": "ED",
-      "sector": "XLU",
-      "composite_score": 3.5,
-      "entry_price": 115.81,
-      "stop": 111.34,
-      "weight_pct": 16.2,
-      "shares": 55
-    },
-    {
-      "ticker": "DUK",
-      "sector": "XLU",
+      "ticker": "ABBV",
+      "sector": "XLV",
       "composite_score": 4.6,
-      "entry_price": 126.88,
-      "stop": 122.45,
-      "weight_pct": 12.3,
-      "shares": 38
-    },
-    {
-      "ticker": "SO",
-      "sector": "XLU",
-      "composite_score": 5.6,
-      "entry_price": 92.81,
-      "stop": 89.61,
-      "weight_pct": 10.1,
-      "shares": 43
+      "entry_price": 287.33,
+      "stop": 272.69,
+      "weight_pct": 13.7,
+      "shares": 19
     }
   ]
 }
