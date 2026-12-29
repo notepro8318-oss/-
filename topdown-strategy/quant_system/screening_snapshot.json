@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "regime": "BULL",
   "sideways_mode": "HYBRID",
   "leaders": [
     "XLC",
-    "XLI"
+    "XLRE"
   ],
   "candidates": [
     {
+      "ticker": "WELL",
+      "sector": "XLRE",
+      "composite_score": 2.2,
+      "entry_price": 265.3,
+      "stop": 253.94,
+      "weight_pct": 29.6,
+      "shares": 111
+    },
+    {
       "ticker": "DIS",
       "sector": "XLC",
-      "composite_score": 1.3,
-      "entry_price": 136.27,
-      "stop": 129.76,
-      "weight_pct": 39.1,
-      "shares": 286
+      "composite_score": 3.0,
+      "entry_price": 135.3,
+      "stop": 129.07,
+      "weight_pct": 21.7,
+      "shares": 160
+    },
+    {
+      "ticker": "AMT",
+      "sector": "XLRE",
+      "composite_score": 3.2,
+      "entry_price": 204.34,
+      "stop": 195.89,
+      "weight_pct": 20.3,
+      "shares": 99
     },
     {
       "ticker": "VZ",
       "sector": "XLC",
-      "composite_score": 2.3,
-      "entry_price": 51.29,
-      "stop": 48.93,
-      "weight_pct": 22.1,
-      "shares": 430
+      "composite_score": 4.3,
+      "entry_price": 51.33,
+      "stop": 49.09,
+      "weight_pct": 15.1,
+      "shares": 294
     },
     {
-      "ticker": "ADP",
-      "sector": "XLI",
-      "composite_score": 2.7,
-      "entry_price": 317.59,
-      "stop": 301.16,
-      "weight_pct": 18.8,
-      "shares": 59
-    },
-    {
-      "ticker": "RTX",
-      "sector": "XLI",
+      "ticker": "CCI",
+      "sector": "XLRE",
       "composite_score": 4.9,
-      "entry_price": 211.38,
-      "stop": 201.47,
-      "weight_pct": 10.4,
-      "shares": 49
-    },
-    {
-      "ticker": "GE",
-      "sector": "XLI",
-      "composite_score": 5.3,
-      "entry_price": 360.12,
-      "stop": 335.46,
-      "weight_pct": 9.6,
-      "shares": 26
+      "entry_price": 91.83,
+      "stop": 87.14,
+      "weight_pct": 13.3,
+      "shares": 144
     }
   ]
 }
