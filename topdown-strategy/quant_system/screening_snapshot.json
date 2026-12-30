@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "regime": "BULL",
   "sideways_mode": "HYBRID",
   "leaders": [
-    "XLC",
-    "XLRE"
+    "XLE",
+    "XLC"
   ],
   "candidates": [
     {
-      "ticker": "WELL",
-      "sector": "XLRE",
-      "composite_score": 2.2,
-      "entry_price": 265.3,
-      "stop": 253.94,
-      "weight_pct": 29.6,
-      "shares": 111
-    },
-    {
-      "ticker": "DIS",
-      "sector": "XLC",
-      "composite_score": 3.0,
-      "entry_price": 135.3,
-      "stop": 129.07,
-      "weight_pct": 21.7,
-      "shares": 160
-    },
-    {
-      "ticker": "AMT",
-      "sector": "XLRE",
-      "composite_score": 3.2,
-      "entry_price": 204.34,
-      "stop": 195.89,
-      "weight_pct": 20.3,
-      "shares": 99
+      "ticker": "PSX",
+      "sector": "XLE",
+      "composite_score": 3.4,
+      "entry_price": 261.85,
+      "stop": 245.12,
+      "weight_pct": 24.1,
+      "shares": 92
     },
     {
       "ticker": "VZ",
       "sector": "XLC",
-      "composite_score": 4.3,
-      "entry_price": 51.33,
-      "stop": 49.09,
-      "weight_pct": 15.1,
-      "shares": 294
+      "composite_score": 4.0,
+      "entry_price": 51.45,
+      "stop": 49.41,
+      "weight_pct": 20.5,
+      "shares": 398
     },
     {
-      "ticker": "CCI",
-      "sector": "XLRE",
-      "composite_score": 4.9,
-      "entry_price": 91.83,
-      "stop": 87.14,
-      "weight_pct": 13.3,
-      "shares": 144
+      "ticker": "COP",
+      "sector": "XLE",
+      "composite_score": 4.1,
+      "entry_price": 139.56,
+      "stop": 131.71,
+      "weight_pct": 20.0,
+      "shares": 143
+    },
+    {
+      "ticker": "DIS",
+      "sector": "XLC",
+      "composite_score": 4.6,
+      "entry_price": 135.5,
+      "stop": 129.34,
+      "weight_pct": 17.8,
+      "shares": 131
+    },
+    {
+      "ticker": "VLO",
+      "sector": "XLE",
+      "composite_score": 4.7,
+      "entry_price": 377.71,
+      "stop": 350.41,
+      "weight_pct": 17.5,
+      "shares": 46
     }
   ]
 }
